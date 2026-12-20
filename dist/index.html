@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0a14">
+  <meta name="description" content="幻夢宇宙原創角色展。探索人物、衣裝與設定圖。">
+  <title>幻夢宇宙 | Fantasy Dream</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="opening.css">
+  <script defer src="characters.js"></script>
+  <script defer src="exhibition.js"></script>
+  <script defer src="opening.js"></script>
+</head>
+<body>
+  <header class="masthead" id="top">
+    <a class="brand" href="#top"><span aria-hidden="true">◈</span> 幻夢宇宙</a>
+    <nav id="roster" aria-label="角色索引"></nav>
+    <button class="pv-replay" type="button" hidden>▶ 播放開場 PV</button>
+  </header>
+  <main>
+    <h1 class="sr-only">幻夢宇宙</h1>
+    <div id="showcase"></div>
+  </main>
+  <footer>
+    <a class="brand" href="#top"><span aria-hidden="true">↑</span> 回到頂部</a>
+    <div class="footer-meta">
+      <span>幻夢計畫2027 #FantasyDreamProject</span>
+      <span>網頁維護者/著作權所有人 楷菇 CKxSD</span>
+    </div>
+  </footer>
+  <template id="scene-template">
+    <article class="chapter">
+      <div class="stage">
+        <div class="stage-art" aria-hidden="true">
+          <img class="poster" alt="">
+          <div class="shade"></div>
+          <div class="stage-grid"></div>
+          <div class="starlight"></div>
+          <div class="orbit"><i></i><i></i><i></i></div>
+          <p class="ghost-title"></p>
+        </div>
+        <div class="stage-cut" aria-hidden="true"></div>
+        <div class="stage-copy">
+          <p class="outfit"></p>
+          <span class="palette-label" hidden></span>
+          <h2></h2>
+          <p class="roman"></p>
+          <p class="description"></p>
+        </div>
+        <div class="art-panel">
+          <div class="art-flip">
+            <div class="art-face art-front"><img class="standee" alt=""></div>
+            <div class="art-face art-back" inert><img class="setting" alt=""></div>
+          </div>
+          <button class="art-trigger" type="button" aria-expanded="false">
+            <span class="art-label"><span class="art-icon" aria-hidden="true">↻</span><span class="art-action">查看設定圖</span></span>
+          </button>
+        </div>
+      </div>
+      <div class="scene-seam" aria-hidden="true"><span></span></div>
+    </article>
+  </template>
+  <noscript>請啟用 JavaScript 以瀏覽角色及設定圖。</noscript>
+  <dialog class="pv" aria-label="幻夢宇宙角色開場動畫">
+    <div class="pv-screen"></div>
+    <div class="pv-bars" aria-hidden="true"></div>
+    <audio class="pv-audio" preload="auto" src="assets/opening-score.wav"></audio>
+    <div class="pv-controls">
+      <button class="pv-sound" type="button" aria-label="開場聲音" aria-pressed="false">開啟聲音</button>
+      <button class="pv-skip" type="button" autofocus>跳過開場 ↗</button>
+    </div>
+  </dialog>
+</body>
+</html>
