@@ -2,6 +2,19 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="utf-8">
+  <script>
+    if (location.protocol === "https:" || location.protocol === "http:") {
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        window.dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      const tag = document.createElement("script");
+      tag.async = true;
+      tag.src = "https://www.googletagmanager.com/gtm.js?id=GTM-PMKZVXQD";
+      document.head.append(tag);
+    }
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0c0a14">
   <meta name="description" content="幻夢宇宙原創角色展。探索人物、衣裝與設定圖。">
